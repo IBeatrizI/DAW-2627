@@ -1,69 +1,84 @@
 # DAW 2026/2027 — Gestão de Presenças em Contexto Letivo
 
-**Licenciatura em Engenharia Informática · Desenvolvimento de Aplicações Web · UPBeja**  
-**Autores:** Beatriz Caixeiro (21198) e Eduardo Madeira (26889)  
-**Estado:** Fase 1 — Análise e Desenho documentada; Fase 2 — implementação prevista.
+**Licenciatura em Engenharia Informática · Desenvolvimento de Aplicações Web · IPBeja**
 
-## Objetivo
+**Autores:** Beatriz Caixeiro (21198) e Eduardo Madeira (26889)
 
-A solução proposta apoia docentes no planeamento de aulas e registo de presenças, permite encerrar semanas e consultar indicadores de assiduidade, e disponibiliza estatísticas de utilização da plataforma. Os dados académicos de referência são pressupostos como importados; as interfaces e os modelos aqui representados são artefactos de **análise e desenho**, não uma aplicação já implementada.
+**Estado:** Fase 1 concluída; Fase 2 em preparação.
 
-## Os cinco casos de uso
+## Sobre o projeto
 
-| UC | Funcionalidade | Atores |
-|---|---|---|
-| UC1 | Criação da pauta (15 semanas vazias) e planeamento das aulas | Docente |
-| UC2 | Registo de presenças, com gravação e validações | Docente |
-| UC3 | Encerramento e histórico semanal | Docente |
-| UC4 | Consulta e análise da assiduidade | Docente, Técnico e Dirigente |
-| UC5 | Análise da utilização da plataforma | Técnico do Gabinete de Qualidade |
+O sistema pretende apoiar a gestão das pautas e do registo de presenças nas aulas, o encerramento semanal, a consulta de indicadores de assiduidade e a análise da utilização da plataforma. O acesso às funcionalidades depende do perfil e do âmbito de atuação de cada utilizador.
 
-A relação entre UC1 → UC2 → UC3 → UC4 é principalmente uma dependência **de dados**; UC5 consulta registos de atividade da aplicação.
+## Casos de uso
 
-## Documentos da fase 1
+| UC | Funcionalidade | Atores | Responsabilidade prevista no relatório |
+|---|---|---|---|
+| UC1 | Criar pautas e planear aulas | Docente | Beatriz |
+| UC2 | Registar presenças | Docente | Beatriz |
+| UC3 | Encerrar semanas e consultar o histórico | Docente | Eduardo |
+| UC4 | Consultar e analisar a assiduidade | Docente, técnico e dirigente | Eduardo |
+| UC5 | Analisar a utilização do sistema | Técnico do Gabinete de Qualidade | Eduardo; a confirmar  |
 
-- [01 — Atores e requisitos](gestao-presencas/docs/fase1/01-atores-requisitos.md)
-- [02 — Casos de uso](gestao-presencas/docs/fase1/02-casos-de-uso.md)
-- [03 — Modelo de dados](gestao-presencas/docs/fase1/03-base-de-dados.md)
-- [04 — Storyboards e wireframes finais (todas as imagens)](gestao-presencas/docs/fase1/04-prototipos.md)
-- [05 — Perfis e permissões](gestao-presencas/docs/fase1/05-perfis-permissoes.md)
-- [Inventário das imagens com origem e SHA-256](gestao-presencas/prototypes/manifesto-imagens.csv)
+Os UC1–UC4 relacionam-se pela sequência de dados: pauta → aulas → presenças → encerramento → indicadores. O UC5 utiliza os registos de atividade da plataforma.
 
-## Diagramas finais
+## Documentação
 
-[![Diagrama UML](gestao-presencas/diagrams/casos-de-uso.png)](gestao-presencas/diagrams/casos-de-uso.png)
+### Fase 1 — Análise e desenho
 
-- [Modelo E/R conceptual](gestao-presencas/diagrams/modelo-er-conceptual.png)
-- [Modelo relacional completo](gestao-presencas/diagrams/modelo-relacional-completo.png)
-- [Notas sobre fontes editáveis anteriores](gestao-presencas/diagrams/README.md)
+- [Índice da documentação e dos recursos](docs/fase1/README.md)
+- [Atores e requisitos](docs/fase1/01-atores-requisitos.md)
+- [Casos de uso](docs/fase1/02-casos-de-uso.md)
+- [Modelo de dados](docs/fase1/03-base-de-dados.md)
+- [Storyboards e wireframes](docs/fase1/04-prototipos.md)
+- [Perfis e permissões](docs/fase1/05-perfis-permissoes.md)
 
-## Protótipos finais
+[![Diagrama dos casos de uso](docs/fase1/diagrams/casos-de-uso.png)](docs/fase1/diagrams/casos-de-uso.png)
 
-- [Storyboards UC1–UC5](gestao-presencas/docs/fase1/04-prototipos.md#storyboards-por-caso-de-uso)
-- [Wireframes UC1–UC5](gestao-presencas/docs/fase1/04-prototipos.md#wireframes-finais-por-caso-de-uso)
-- [Figma — fonte editável dos wireframes](https://www.figma.com/design/Xf0du0j4eXayTwgKas7hOE/DAW-2026%E2%80%932027-%C2%B7-Gest%C3%A3o-de-Presen%C3%A7as-%E2%80%94-Wireframes-e-Storyboards)
+### Fase 2 — Implementação
 
-O pacote de imagens finais recebido em **05/11/2026** inclui 3 diagramas, 5 storyboards e 25 wireframes. **Não inclui** exportações independentes da Homepage nem do storyboard geral.
+- [Arquitetura e organização previstas](docs/fase2/README.md)
+- [Plano de implementação e critérios de aceitação](docs/fase2/plano-implementacao.md)
+- [Decisões técnicas a validar](docs/fase2/decisoes-tecnicas.md)
+- [Fluxo de trabalho Git](CONTRIBUTING.md)
 
-## Organização
+## Estrutura do repositório
 
 ```text
 DAW-2627/
 ├── README.md
+├── CONTRIBUTING.md
 ├── .gitignore
-├── COMMITES-E-SUBMISSAO.md
+├── docs/
+│   ├── fase1/
+│   │   ├── 01-atores-requisitos.md
+│   │   ├── 02-casos-de-uso.md
+│   │   ├── 03-base-de-dados.md
+│   │   ├── 04-prototipos.md
+│   │   ├── 05-perfis-permissoes.md
+│   │   ├── diagrams/
+│   │   ├── prototypes/
+│   │   │   ├── storyboards/
+│   │   │   └── wireframes/uc1…uc5/
+│   │   └── report/
+│   └── fase2/
+│       ├── README.md
+│       ├── plano-implementacao.md
+│       └── decisoes-tecnicas.md
 └── gestao-presencas/
-    ├── docs/fase1/
-    │   ├── 01-atores-requisitos.md
-    │   ├── 02-casos-de-uso.md
-    │   ├── 03-base-de-dados.md
-    │   ├── 04-prototipos.md
-    │   └── 05-perfis-permissoes.md
-    ├── diagrams/            # PNG finais + fontes existentes
-    ├── prototypes/          # storyboards/, wireframes/UC1–UC5
-    └── report/README.md
+    ├── README.md
+    ├── api/              # a criar na implementação
+    └── web/              # a criar na implementação
 ```
 
-## Fase seguinte
+A fase 1 mantém os seus artefactos de referência; o código das aplicações ficará separado da documentação. A reorganização não altera o modelo de dados nem as regras de negócio da fase 1. O estado anterior pode ser consultado no [commit final da documentação](https://github.com/IBeatrizI/DAW-2627/tree/823dfe025b926e5c809c56d062c92ed991ea8524).
 
-Implementação prevista: **Laravel (PHP), MVC/Blade, API REST e MySQL**, seguida de integração e testes funcionais. As permissões de Docente, Técnico e Dirigente são modeladas através das tabelas `utilizador` e `perfil`, não de tabelas específicas por profissão.
+## Tecnologias previstas
+
+- **API REST:** PHP e Laravel 12.x, com regras de negócio e acesso à base de dados.
+- **Aplicação web:** Laravel 12.x, MVC e Blade, consumindo a API.
+- **Base de dados:** MySQL 8.4.
+- **Prototipagem:** Figma e Excalidraw.
+- **Versionamento:** Git e GitHub.
+
+Ainda não existe uma aplicação funcional neste repositório. As instruções de instalação, configuração e execução serão acrescentadas após a inicialização dos projetos.

@@ -15,7 +15,7 @@ Este documento especifica os cinco casos de uso do sistema de Gestão de Presen�
 
 O diagrama UML representa **os cinco casos de uso e os respetivos atores com interação direta numa única fronteira de sistema**. O Aluno é uma entidade do domínio e um interveniente indireto, mas não inicia operações na aplicação nesta fase; por isso não é ligado artificialmente aos casos de uso no diagrama UML. Diretor de escola e Presidência são dois perfis de Dirigente, ambos associados ao UC4.
 
-![Diagrama UML dos cinco casos de uso](../../diagrams/casos-de-uso.png)
+![Diagrama UML dos cinco casos de uso](diagrams/casos-de-uso.png)
 
 **Nota de notação:** as linhas contínuas representam associações ator–caso de uso. O encadeamento entre UC1–UC4 é uma dependência **dos dados produzidos**, explicada na secção 2.1, e não uma relação UML `<<include>>`/`<<extend>>`. O UC5 utiliza registos de atividade recolhidos automaticamente ao utilizar a aplicação e não depende do encerramento semanal.
 
