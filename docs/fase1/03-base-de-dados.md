@@ -45,9 +45,9 @@ A origem e o formato concreto dos ficheiros de importação ainda não estão de
 
 ## 3. Diagrama Entidade-Relação (E/R conceptual)
 
-![Modelo Entidade-Relação (E/R) conceptual — imagem final](../../diagrams/modelo-er-conceptual.png)
+![Modelo Entidade-Relação (E/R) conceptual — imagem final](diagrams/modelo-er-conceptual.png)
 
-**Ficheiros do diagrama completo:** [SVG ampliável](../../diagrams/modelo-er-conceptual.svg) · [PNG](../../diagrams/modelo-er-conceptual.png) · **[ficheiro Draw.io editável](../../diagrams/modelo-er-conceptual.drawio)**. O Draw.io, com quatro páginas, é a **fonte de referência para o E/R conceptual**: alterações às entidades, relações ou cardinalidades devem ser feitas nesse ficheiro e refletidas nas exportações SVG/PNG. A versão [Graphviz DOT](../../diagrams/modelo-er-conceptual.dot) é uma representação alternativa e não reproduz necessariamente o posicionamento do Draw.io.
+**Ficheiros do diagrama completo:** [SVG ampliável](diagrams/modelo-er-conceptual.svg) · [PNG](diagrams/modelo-er-conceptual.png) · **[ficheiro Draw.io editável](diagrams/modelo-er-conceptual.drawio)**. O Draw.io, com quatro páginas, é a **fonte de referência para o E/R conceptual**: alterações às entidades, relações ou cardinalidades devem ser feitas nesse ficheiro e refletidas nas exportações SVG/PNG. A versão [Graphviz DOT](diagrams/modelo-er-conceptual.dot) é uma representação alternativa e não reproduz necessariamente o posicionamento do Draw.io.
 
 O E/R conceptual contém **19 entidades e 24 relações**, desenhados com a notação solicitada pelo docente: **retângulos** para entidades, **losangos** para relações e **cardinalidades** junto às entidades. As entidades associativas `ATRIBUICAO_UC`, `INSCRICAO` e `PRESENCA` aparecem explicitamente para permitir corresponder o E/R ao modelo lógico relacional, sem perder a relação N:M subjacente.
 
@@ -61,9 +61,9 @@ Para a leitura e apresentação, o modelo completo também está repartido em vi
 
 | Área | Diagrama | Conteúdo |
 |---|---|---|
-| Estrutura académica | [Abrir SVG](../../diagrams/er-academica.svg) | Escola, curso, UC, ano letivo, sala, turma, aluno e inscrição |
-| Gestão de presenças | [Abrir SVG](../../diagrams/er-gestao_presencas.svg) | Turma, pauta, semana, aula, sala, presença, inscrição, histórico e docente |
-| Utilizadores e atividade | [Abrir SVG](../../diagrams/er-utilizadores_atividade.svg) | Perfis, docentes, atribuições, criação/encerramento, utilização e auditoria |
+| Estrutura académica | [Abrir SVG](diagrams/er-academica.svg) | Escola, curso, UC, ano letivo, sala, turma, aluno e inscrição |
+| Gestão de presenças | [Abrir SVG](diagrams/er-gestao_presencas.svg) | Turma, pauta, semana, aula, sala, presença, inscrição, histórico e docente |
+| Utilizadores e atividade | [Abrir SVG](diagrams/er-utilizadores_atividade.svg) | Perfis, docentes, atribuições, criação/encerramento, utilização e auditoria |
 
 ### 3.2. Principais cardinalidades e interpretação
 
@@ -93,7 +93,7 @@ Para a leitura e apresentação, o modelo completo também está repartido em vi
 
 ### 3.3. Manutenção do modelo no Draw.io
 
-Para editar o E/R, abrir o ficheiro [`modelo-er-conceptual.drawio`](../../diagrams/modelo-er-conceptual.drawio) em [diagrams.net](https://app.diagrams.net/). A **primeira página** contém as 19 entidades e os 24 relações do modelo completo; as **três páginas seguintes** são vistas de leitura da estrutura académica, gestão de presenças e utilizadores/atividade. Nessas páginas, uma entidade pode surgir novamente por razões de legibilidade: trata-se da mesma entidade do modelo completo.
+Para editar o E/R, abrir o ficheiro [`modelo-er-conceptual.drawio`](diagrams/modelo-er-conceptual.drawio) em [diagrams.net](https://app.diagrams.net/). A **primeira página** contém as 19 entidades e os 24 relações do modelo completo; as **três páginas seguintes** são vistas de leitura da estrutura académica, gestão de presenças e utilizadores/atividade. Nessas páginas, uma entidade pode surgir novamente por razões de legibilidade: trata-se da mesma entidade do modelo completo.
 
 Após qualquer alteração, exportar novamente a página completa para `modelo-er-conceptual.svg` e `modelo-er-conceptual.png`, mantendo os nomes indicados. Se a alteração tiver consequências no esquema, atualizar **também** o Mermaid da secção 4.1, o dicionário da secção 4.2, as restrições e os documentos de requisitos/casos de uso afetados. As páginas de detalhe são auxiliares: a presença de uma ligação numa vista parcial não significa que exista uma relação adicional na base de dados.
 
@@ -103,9 +103,9 @@ Após qualquer alteração, exportar novamente a página completa para `modelo-e
 
 O modelo lógico relacional contém as mesmas **19 tabelas** e as **24 ligações por chave estrangeira** do E/R, agora com os atributos, os tipos MySQL, as chaves primárias, as chaves estrangeiras e as chaves únicas simples. As associações N:M são implementadas pelas tabelas `atribuicao_uc`, `inscricao` e `presenca`.
 
-**Diagrama relacional completo:** [SVG ampliável](../../diagrams/modelo-relacional-completo.svg) · [PNG](../../diagrams/modelo-relacional-completo.png) · **[código Mermaid editável](../../diagrams/modelo-relacional-completo.mmd)** · [fonte Graphviz DOT](../../diagrams/modelo-relacional-completo.dot). O Mermaid descreve o **esquema e as cardinalidades**; a disposição das caixas é produzida automaticamente. Para uma consulta rápida, utilizam-se as vistas funcionais da secção 4.1.1.
+**Diagrama relacional completo:** [SVG ampliável](diagrams/modelo-relacional-completo.svg) · [PNG](diagrams/modelo-relacional-completo.png) · **[código Mermaid editável](diagrams/modelo-relacional-completo.mmd)** · [fonte Graphviz DOT](diagrams/modelo-relacional-completo.dot). O Mermaid descreve o **esquema e as cardinalidades**; a disposição das caixas é produzida automaticamente. Para uma consulta rápida, utilizam-se as vistas funcionais da secção 4.1.1.
 
-![Modelo lógico relacional completo — imagem final](../../diagrams/modelo-relacional-completo.png)
+![Modelo lógico relacional completo — imagem final](diagrams/modelo-relacional-completo.png)
 
 A versão seguinte em Mermaid faz parte do próprio documento Markdown e pode ser editada ou visualizada em plataformas compatíveis:
 
@@ -317,9 +317,9 @@ Para evitar uma figura demasiado densa durante a defesa, disponibilizam-se tamb�
 
 | Vista | SVG | Mermaid |
 |---|---|---|
-| Estrutura académica | [Ver diagrama](../../diagrams/relacional-academica.svg) | [Abrir código](../../diagrams/relacional-academica.mmd) |
-| Gestão de presenças | [Ver diagrama](../../diagrams/relacional-gestao_presencas.svg) | [Abrir código](../../diagrams/relacional-gestao_presencas.mmd) |
-| Utilizadores e atividade | [Ver diagrama](../../diagrams/relacional-utilizadores_atividade.svg) | [Abrir código](../../diagrams/relacional-utilizadores_atividade.mmd) |
+| Estrutura académica | [Ver diagrama](diagrams/relacional-academica.svg) | [Abrir código](diagrams/relacional-academica.mmd) |
+| Gestão de presenças | [Ver diagrama](diagrams/relacional-gestao_presencas.svg) | [Abrir código](diagrams/relacional-gestao_presencas.mmd) |
+| Utilizadores e atividade | [Ver diagrama](diagrams/relacional-utilizadores_atividade.svg) | [Abrir código](diagrams/relacional-utilizadores_atividade.mmd) |
 
 #### 4.1.2. Restrições de unicidade importantes
 
@@ -988,8 +988,8 @@ Para garantir a consistência e a fiabilidade das métricas do UC5, devem ser co
 
 O ZIP de imagens finais de 05/11/2026 fornece a versão gráfica de referência para o relatório e o GitHub:
 
-- [Diagrama UML (PNG final)](../../diagrams/casos-de-uso.png)
-- [Modelo E/R conceptual (PNG final)](../../diagrams/modelo-er-conceptual.png)
-- [Modelo relacional completo (PNG final)](../../diagrams/modelo-relacional-completo.png)
+- [Diagrama UML (PNG final)](diagrams/casos-de-uso.png)
+- [Modelo E/R conceptual (PNG final)](diagrams/modelo-er-conceptual.png)
+- [Modelo relacional completo (PNG final)](diagrams/modelo-relacional-completo.png)
 
 As **19 tabelas**, as chaves e as **24 relações** da versão do relatório mantêm-se. A regra de negócio `PAUTA — SEMANA` é de 15 semanas por pauta; `SEMANA — AULA` admite **zero ou várias** aulas; o `historico_semanal` pertence à **semana** e só existe após o encerramento. O registo de `presenca` liga cada `aula` à `inscricao` do aluno.

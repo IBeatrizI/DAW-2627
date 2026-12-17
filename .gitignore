@@ -1,0 +1,29 @@
+# Configurações locais do IDE e do sistema operativo
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Configurações privadas (manter os exemplos versionados)
+.env
+.env.*
+!.env.example
+!.env.testing.example
+
+# Dependências instaladas localmente
+vendor/
+node_modules/
+
+# Artefactos locais do Laravel
+/gestao-presencas/api/public/build/
+/gestao-presencas/web/public/build/
+/gestao-presencas/api/public/hot
+/gestao-presencas/web/public/hot
+/gestao-presencas/api/public/storage
+/gestao-presencas/web/public/storage
+*.log
+.phpunit.result.cache
+.phpunit.cache/
+
+# Dados e exportações locais de desenvolvimento
+/gestao-presencas/local-data/
